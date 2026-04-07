@@ -1,0 +1,30 @@
+# depslib dependency file v1.0
+1763776148 source:c:\users\yashw\documents\dsp_project\qpsk_project\main.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<time.h>
+
+1763777694 source:c:\users\yashw\documents\dsp_project\qpsk_project\tx_pulse_shaping.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+
+1763779256 source:c:\users\yashw\documents\dsp_project\qpsk_project\awgn_channel.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<time.h>
+
+1763779767 source:c:\users\yashw\documents\dsp_project\qpsk_project\matched_filter_all_snr.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+	<string.h>
+
+1763780087 source:c:\users\yashw\documents\dsp_project\qpsk_project\ber_calculation.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<math.h>
+
